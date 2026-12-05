@@ -2,7 +2,7 @@
 # Replay for 2026-12-05 exploratory pass. Run from repo root after npm ci && npm run build.
 set -u
 CLI="node dist/cli.js"
-ROOT=$(mktemp -d "${TMPDIR:-/tmp}/et-replay.XXXXXX")
+ROOT="${ET_SCRATCH:-$(mktemp -d "${TMPDIR:-/tmp}/et-replay.XXXXXX")}"/replay-root
 trap 'rm -rf "$ROOT"' EXIT
 fail=0
 check(){ desc="$1"; expected="$2"; shift 2; out=$("$@" 2>&1); code=$?; if [ "$code" = "$expected" ]; then echo "PASS ($code) $desc"; else echo "FAIL ($code != $expected) $desc: $out"; fail=1; fi; }
