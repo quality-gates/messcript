@@ -6,6 +6,7 @@ exercised, and links the issues it filed. Evidence for a report lives under
 
 | Date | Version | Report | Issues filed |
 |---|---|---|---|
+| 2026-12-05 | 0.1.22 (`8736c03`) | [2026-12-05-messcript.md](2026-12-05-messcript.md) | None |
 | 2026-11-09 | 0.1.21 (`fb11fcd`) | [2026-11-09-messcript.md](2026-11-09-messcript.md) | None |
 | 2026-11-01 | 0.1.19 (`c34600b`) | [2026-11-01-messcript.md](2026-11-01-messcript.md) | None |
 | 2026-10-10 | 0.1.17 (`c951bf2`) | [2026-10-10-messcript.md](2026-10-10-messcript.md) | [#303](https://github.com/quality-gates/messcript/issues/303), [#304](https://github.com/quality-gates/messcript/issues/304) |
