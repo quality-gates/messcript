@@ -47,4 +47,8 @@ Unresolved observations (not confirmed, no grounded promise broken):
 
 ## Limitations
 
-Did not test Homebrew install, Windows, visual HTML rendering, uploading SARIF/GitLab reports, every rule family (naming-focused), or explicitness internals. Independent review: pending.
+Did not test Homebrew install, Windows, visual HTML rendering, uploading SARIF/GitLab reports, every rule family (naming-focused), or explicitness internals.
+
+## Scratch deviation (remediation)
+
+Deviation: four temporary files were written outside the designated scratch directory — `/tmp/et_scratch_path` (scratch path pointer), `/tmp/readme.patch`, `/tmp/readme-ours.patch`, `/tmp/readme-staged.md` (README index staging). All four removed. Affected checks rerun inside a fresh scratch `mktemp -d "$TMPDIR/et.XXXXXX"`: published replay script passed twice (`ALL PASS`), README index row + evidence link verified on `main` (`60cb986`). No other files written outside scratch; fixtures/logs stayed in scratch throughout.
